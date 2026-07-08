@@ -1,0 +1,6 @@
+{
+  "name": "Кадырова Күлсүнай - Математика Мугалими",
+  "description": "Кадырова Күлсүнай Исмаиловна — математика мугалиминин кооз жана интерактивдүү санарип портфолиосу",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
